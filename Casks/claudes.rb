@@ -2,8 +2,7 @@ cask "claudes" do
   version "1.1.3"
   sha256 "ed40fb36146e2625465d860945157412c8181c966b1e883fae727d73bde81b89"
 
-  url "https://github.com/SamuelGadiel/claudes/releases/download/v#{version}/ClaudeS-#{version}.zip",
-      verified: "github.com/SamuelGadiel/claudes/"
+  url "https://github.com/SamuelGadiel/claudes/releases/download/v#{version}/ClaudeS-#{version}.zip"
   name "ClaudeS"
   desc "Menu-bar app to manage multiple Claude Code accounts on macOS"
   homepage "https://github.com/SamuelGadiel/claudes"
